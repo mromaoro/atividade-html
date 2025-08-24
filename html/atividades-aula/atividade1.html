@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Adriele Silva | consultoria em bar</title>
+    <style>
+        /* Adicione seu CSS aqui */
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exercícios</h1>
+    <hr>
+
+    <h2>Parágrafo e quebra de linha</h2>
+    <p>Você pode escrever
+        um parágrafo de
+        qualquer jeito.
+        Basta colocar tudo no meio do par de tags&lt;p&gt; e &lt;/p&gt;. <!--  less then / grater then-->
+    </p>
+    <p>Se precisar quebrar
+        o texto em algum lugar específico <br> como esse, utilize a tag &lt;br&gt;.
+    </p>
+
+    <h2>Simbolos especiais</h2>
+    <p>vamos adicionar simbolos especiais: <br>
+        
+        <!-- simbolos https://www.w3schools.com/html/html_symbols.asp -->
+        &reg; &copy; &euro; &pound; &yen; &sect; &deg; &plusmn; &sup2; &sup3; &frac14; &frac12; &frac34;
+        
+        <!-- emoji -->
+        &#128512; &#128513; &#128514; &#128515; &#128516; &#128517; &#128518; &#128519; &#128520; &#196;
+    </p>
+
+    <h2>Imagem</h2>
+    <!-- 
+        ATENÇÃO: direitos de uso da imagem:
+        marcadas para reutilização com modificação <br>
+        marcadas para reutilização <br>
+
+        weekpedia, pixels, unsplash, freepick, howpixel, pixelbay, wekimedia commons
+
+        <h4>GIMP</h4> para manipulação de imagens e transformação no formato web
+
+        formatos utilizados: .jpg, .png, .gif
+
+        jpg = compacta uma imagem, surgiu em 1983. imagem com fundo
+        png = criado pela w3c para substituir o giff. Permite fundo transparente
+        formato giff é muito antigo, mas voltou pois permite transparência e animação
+    -->
+    <p>
+        Testando carga com imagem. Abaixo você vai ver uma imagem que está na mesma pasta que este arquivo.
+    </p>
+    <img src="imagem1-200.jpg" alt="Adriele silva e seu namorado fazendo drink em um evento no mirante do alto, na chapada dos veadeiros">
+
+    <h2>Ícone de site</h2>
+    <!-- onde buscar ícones?
+     1. iconarchive - www.iconarchive.com
+     2. favicon - www.favicon.cc
+     3. icons8 - www.icons8.com
+     4. flaticon - www.flaticon.com -->
+    <p>
+        Para adicionar um ícone ao seu site, você pode usar a tag &lt;link&gt; no &lt;head&gt; do seu HTML, assim:
+    </p>
+    <pre>
+        &lt;link rel="icon" type="image/x-icon" href="caminho/para/seu/favicon.ico"&gt;
+    </pre>
+    <!-- Tag <pre> é usada para exibir código pré-formatado, mantendo a formatação original, como espaços e quebras de linha. -->
+
+
+    <h2>Hierarquia de títulos</h2>
+
+    <h1>Títulos</h1>
+    <h2>Subtítulo 1</h2>
+    <h3>Subtítulo 1.1</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus nam commodi at fuga animi repudiandae, dolore quia! Sequi ea atque incidunt voluptate, similique enim modi dolorum nobis ad quas tenetur!</p>
+    <h3>Subtítulo 1.2</h3>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati sapiente ipsum omnis veritatis ut, recusandae quibusdam perferendis possimus dolor voluptate, commodi est aspernatur? Provident quaerat, impedit ullam earum laborum quasi.</p>
+    <h2>Subtítulo 2</h2>
+    <h3>Subtítulo 2.1</h3>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita voluptates mollitia reiciendis! Esse fugit exercitationem, soluta facere blanditiis quaerat a et adipisci, pariatur tempora voluptate quasi? Minima voluptatibus pariatur assumenda.</p>
+    <h3>Subtítulo 2.2</h3>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati natus, esse quisquam similique ea in assumenda eum aliquam earum delectus consequuntur culpa unde facere provident, impedit nemo! Veritatis, officia molestias?</p>
+
+    <h2>Formatação de texto com semântica</h2>
+    
+    <p>
+        <h3><strong>html 4 versus html 5</strong></h3>
+        O html 4 permitia a formatação de texto através de tags como &lt;b&gt; e &lt;i&gt;, enquanto o html 5 introduziu uma abordagem mais semântica, utilizando tags como &lt;strong&gt; e &lt;em&gt; para transmitir significado além da simples apresentação visual.
+
+
+        <h3><strong>Semântica no SEO</strong></h3>
+        A semântica é fundamental para o SEO, pois ajuda os motores de busca a entenderem o conteúdo das páginas. Ao utilizar tags HTML semânticas, como &lt;header&gt;, &lt;footer&gt;, &lt;article&gt; e &lt;section&gt;, você está fornecendo informações contextuais que podem melhorar a indexação e a relevância do seu site nos resultados de busca.
+    </p>
+    <p>
+        Eu moro na <address>Rua campo erê, 120 - Guarulhos - SP</address>
+    </p>
+
+    <h2>Formatação de textos</h2>
+    <h3>Negrito</h3>
+    <p>Para deixar um texto em negrito, você pode usar a tag &lt;strong&gt; ou &lt;b&gt;.</p>
+    <p>
+        O <strong>termo em destaque</strong> é semântico e transmite a importância do conteúdo.
+        <br>
+        O <b>termo em destaque</b> não é semântico e não transmite a importância do conteúdo.
+    </p>
+    <h3>Itálico</h3>
+    <p>Para deixar um texto em itálico, você pode usar a tag &lt;em&gt; ou &lt;i&gt;.</p>
+    <p>
+        O <em>termo em destaque</em> é semântico e transmite a importância do conteúdo.
+        <br>
+        O <i>termo em destaque</i> não é semântico e não transmite a importância do conteúdo.
+    </p>
+    <h3>Texto em movimento</h3>
+    <p>Para criar um texto em movimento, você pode usar a tag &lt;marquee&gt;.<strong>Mas hoje isso é feito no CSS com animações.</strong></p>
+    <marquee behavior="scroll" direction="right" scrollamount="10" style="color: #e1230d;">Texto em movimento</marquee>
+    <h3>Marcado</h3>
+    <p>Para deixar um texto marcado, você pode usar a tag &lt;mark&gt;.</p>
+    <p>
+        O <mark style="background-color: bisque;">termo em destaque</mark> 
+    </p>
+    <h3>Sublinhado</h3>
+    <p>Para deixar um texto sublinhado, você pode usar a tag &lt;u&gt;.</p>
+    <p>
+        O <u>termo em destaque</u>
+    </p>
+    <h3>Riscado</h3>
+    <p>Para deixar um texto riscado, você pode usar a tag &lt;s&gt;.</p>
+    <p>
+        O <s>termo em destaque</s>
+    </p>
+    <h3>sobrescrito</h3>
+    <p>Para deixar um texto sobrescrito, você pode usar a tag &lt;sup&gt;.</p>
+    <p>
+        O <sup>termo em destaque</sup>
+    </p>
+    <h3>subscrito</h3>
+    <p>Para deixar um texto subscrito, você pode usar a tag &lt;sub&gt;.</p>
+    <p>
+        O <sub>termo em destaque</sub>
+    </p>
+
+    <h3>código fonte</h3>
+    <p>Para deixar um texto em fonte mono espaçada, você pode usar a tag &lt;pre&gt; ou a tag &lt;code&gt;. A diferença entre elas é que a tag &lt;pre&gt; mantém a formatação original, como espaços e quebras de linha, enquanto a tag &lt;code&gt; é usada para exibir trechos de código em uma fonte monoespaçada, mas não mantém a formatação original.</p>
+    <p>
+        código feito com a tag &lt;code&gt;:
+        <code>
+            if (condição) { <br>
+                // código a ser executado se a condição for verdadeira <br>
+            } else { <br>
+                // código a ser executado se a condição for falsa <br>
+            }
+        </code>
+        <br>
+        código feito com a tag &lt;pre&gt;:
+        <pre>
+            if (condição) { <br>
+                // código a ser executado se a condição for verdadeira <br>
+            } else { <br>
+                // código a ser executado se a condição for falsa <br>
+            }
+        </pre>
+    </p>
+    <h3>citação simples com a tag q</h3>
+    <p>Para fazer uma citação simples, você pode usar a tag &lt;q&gt;.</p>
+    <p>
+        Esta é uma citação simples: <q>Esta é uma citação em linha.</q>
+    </p>
+    <h3>citação em bloco</h3>
+    <blockquote cite="https://www.exemplo.com">
+        <p>Esta é uma citação em bloco.</p>
+    </blockquote>
+    <h3>abreviações</h3>
+    <p>Para marcar uma abreviação, você pode usar a tag &lt;abbr&gt;.</p>
+    <p>
+        A abreviação para <abbr title="Hypertext Markup Language">HTML</abbr> é comumente usada na web.
+    </p>
+
+    <h2>Listas</h2>
+    <h3>Listas ordenadas</h3>
+    <p>Para criar uma lista ordenada, você pode usar a tag &lt;ol&gt;.</p>
+    <ol>
+        <li>despertador</li>
+        <li>acordar</li>
+        <li>banho</li>
+        <li>vestir</li>
+        <li>café da manhã</li>
+    </ol>
+    <p>
+        personalização de listas: <br>
+        type="1" (números) <br>
+        type="A" (letras maiúsculas) <br>
+        type="a" (letras minúsculas) <br>
+        type="I" (números romanos maiúsculos) <br>
+        type="i" (números romanos minúsculos) <br>
+
+        start="5" (inicia a lista a partir do número 5)
+
+    </p>
+
+    <h3>Listas não ordenadas</h3>
+    <p>Para criar uma lista não ordenada, você pode usar a tag &lt;ul&gt;.</p>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+    <p>personalização de listas não ordenadas: <br>
+        type="disc" (padrão, círculo preenchido) <br>
+        type="circle" (círculo vazio) <br>
+        type="square" (quadrado preenchido) <br>
+        type="none" (sem marcador) <br>
+    </p>
+
+    <h3>Listas de definição</h3>
+    <p>Para criar uma lista de definição, você pode usar a tag &lt;dl&gt;.</p>
+    <dl>
+        <dt>Termo 1</dt>
+        <dd>Definição do termo 1.</dd>
+        <dt>Termo 2</dt>
+        <dd>Definição do termo 2.</dd>
+    </dl>
+
+    <!-- utilizado em menus -->
+    <h3>Listas aninhadas</h3>
+    <p>Para criar listas aninhadas, você pode colocar uma lista dentro de outra lista. Utilizada como estrutura para o menu dos sites.</p>
+    <ul>
+        <li>Item 1
+            <ul>
+                <li>Subitem 1</li>
+                <li>Subitem 2</li>
+            </ul>
+        </li>
+        <li>Item 2
+            <ol>
+                <li>Subitem 1</li>
+                <li>Subitem 2</li>
+            </ol>
+        </li>
+    </ul>
+
+    <h2>Links e âncoras</h2>
+    <h2>Links internos</h2>
+    <h2>Links para download</h2>
+    <h2>Imagem dinâmica</h2>
+    <h2>Imagem que se adapta sozinha</h2>
+
+    <h2>Áudio</h2>
+    <p>Para incorporar áudio em sua página, você pode usar a tag &lt;audio&gt;.</p>
+    <audio controls>
+        <source src="C:\Users\mathe\Documents\aula-guanabara\curso1\atividade html\guanacast-33.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+    </audio>
+    <p>Muitos navegadores não tem compatibilidade com o formato MP3. Você pode utilizar os formatos: MP3 WAV OGG</p>
+     <audio preload="metadata" controls loop>
+        <!-- vai tentando carregar os arquivos, como uma lógica IF -->
+        <source src="C:\Users\mathe\Documents\aula-guanabara\curso1\atividade html\guanacast-33.mp3" type="audio/mpeg">
+        <source src="C:\Users\mathe\Documents\aula-guanabara\curso1\atividade html\guanacast-33.ogg" type="audio/ogg">
+        <source src="C:\Users\mathe\Documents\aula-guanabara\curso1\atividade html\guanacast-33.wav" type="audio/wav">
+        <p>Infelizmente seu navegador não consegue reproduzir áudio. <a href="media/guanacast-33.mp3">Clique aqui para baixar o arquivo MP3</a></p>
+     </audio>
+
+     <h2>Vídeo</h2>
+     <p>Para incorporar vídeo em sua página, você pode usar a tag &lt;video&gt;.</p>
+     <p>Muitos navegadores não tem compatibilidade com o formato MP4. Você pode utilizar os formatos: MP4 WEBM OGV</p>
+     <video width="500" height="315" controls poster="imagem1.jpg">
+         <source src="C:\Users\mathe\Documents\aula-guanabara\curso1\atividade html\meu-video.mp4" type="video/mp4" >
+         Seu navegador não suporta o elemento de vídeo.
+     </video>
+
+     <h2>vídeo hospedado</h2>
+     <p>Para incorporar vídeo hospedado em sua página, você pode usar a tag &lt;iframe&gt;.</p>
+
+     <iframe width="560" height="315" src="https://www.youtube.com/embed/1ZeettFfxys?si=azlKzWSx2osrYAmF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+     <!-- Handbrake - Para converter vídeos para diferentes formatos -->
+</body>
+</html>
